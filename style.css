@@ -1,0 +1,204 @@
+/* 기본 글자와 화면 */
+body {
+  font-family: "맑은 고딕", sans-serif;
+  color: #333;
+  margin: 0;
+  background-color: #f7f9fc;
+}
+
+h1 {
+  color: #245b86;
+}
+
+h2, h3 {
+  color: #316b91;
+}
+
+a {
+  color: #1565c0;
+  text-decoration: none;
+}
+
+/* 머리글과 메뉴 */
+header {
+  background-color: #dcecf5;
+  padding: 16px 24px;
+}
+
+.menu {
+  display: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu.open {
+  display: flex;
+}
+
+.item {
+  position: relative;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100px;
+  margin: 0;
+  padding: 8px 16px;
+  list-style: none;
+  background-color: white;
+  border: 1px solid #ccc;
+}
+
+.dropdown.show {
+  display: block;
+}
+
+/* 본문 2단 배치 */
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 24px;
+}
+
+.main {
+  flex: 2 1 500px;
+}
+
+.aside {
+  flex: 1 1 220px;
+  padding: 16px;
+  background-color: #eaf2f7;
+}
+
+/* 자기소개와 취미 사진: flex-wrap으로 좁은 화면에서는 줄바꿈합니다. */
+.intro, .hobby {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 16px;
+  margin: 12px 0;
+  border: 2px solid #b7cfdf;
+  background-color: white;
+}
+
+.intro img, .hobby img {
+  width: 200px;
+}
+
+.intro-text, .hobby-text {
+  flex: 1 1 240px;
+}
+
+.next-step {
+  padding: 16px;
+  margin: 24px 0;
+  background-color: #eaf2f7;
+}
+
+/* 두 번째 페이지에서 선택할 수 있는 계획 카드 */
+.cards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 200px;
+  padding: 16px;
+  border: 2px solid #b7cfdf;
+  margin: 12px 0;
+  background-color: white;
+}
+
+.card:hover {
+  background-color: #edf5fa;
+}
+
+.card.selected {
+  background-color: #dcecf5;
+  border: 2px solid #316b91;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 4px 0;
+  background-color: #dcecf5;
+}
+
+/* 응원 버튼 영역 */
+.cheer {
+  margin: 24px;
+  padding: 20px;
+  text-align: center;
+  background-color: #eaf2f7;
+  border: 1px solid #b7cfdf;
+}
+
+button {
+  padding: 8px 14px;
+  margin: 4px;
+}
+
+footer {
+  color: #777;
+  text-align: center;
+  border-top: 1px solid #ccc;
+  margin-top: 24px;
+  padding: 16px;
+}
+
+/* JavaScript에서 body의 dark 클래스를 켜고 끕니다. */
+body.dark {
+  color: #eeeeee;
+  background-color: #222222;
+}
+
+body.dark header {
+  background-color: #35434d;
+}
+
+body.dark .aside {
+  background-color: #35434d;
+}
+
+body.dark .cheer {
+  background-color: #35434d;
+}
+
+body.dark .intro, body.dark .hobby {
+  background-color: #303030;
+}
+
+body.dark .next-step, body.dark .dropdown, body.dark .tag {
+  background-color: #35434d;
+}
+
+body.dark h1, body.dark h2, body.dark h3 {
+  color: #c6e2f5;
+}
+
+body.dark footer {
+  color: #cccccc;
+}
+
+body.dark .card {
+  color: #eeeeee;
+  background-color: #303030;
+}
+
+body.dark .card.selected {
+  background-color: #455b69;
+}
+
+body.dark a {
+  color: #9ecfff;
+}
